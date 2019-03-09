@@ -28,6 +28,12 @@ Define a service bean
 @Repository 
 Define a DAO bean
 
+@PostConstruct 
+Define a init life-cycle method of bean
+
+@PreDestroy 
+Define a destroy life-cycle method of bean
+
 # Configure and Run Project 
 See #Import and Run project in Eclipse
 

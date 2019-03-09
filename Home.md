@@ -12,7 +12,7 @@ IOC Container manages life-cycle of beans and inject their dependencies.
 1. applicationContex.xml
 1. con.sunilos.spring.ConfigContext.java
 
-#Test program
+# Test program
 com.sunilos.spring.test.TestApplicationContext 
 
 # Annotations Used 

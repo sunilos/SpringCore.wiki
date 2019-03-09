@@ -1,5 +1,9 @@
-# Technologies Used
+# About this SOSSprongCore repository
 
+This repository contains example program for Spring Core.  Spring core defines beans and register them with IOC container.   
+IOC Container manages life-cycle of beans and inject their dependencies.
+ 
+# Technologies Used
 1. Spring 5
 1. Maven
 1. Eclipse Neon 

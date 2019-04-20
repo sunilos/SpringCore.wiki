@@ -6,7 +6,7 @@ This file contains bean definitions using < bean > tag:
 
 Bean dependencies are injected using < property > tag:
 <pre>
-`<bean id="userBean" class="com.sunilos.spring.bean.User">`
+<bean id="userBean" class="com.sunilos.spring.bean.User">
  `<property name="role" ref="roleBean" />`
 `</bean>`
 </pre>

@@ -6,9 +6,9 @@ This file contains bean definitions using < bean > tag:
 
 Bean dependencies are injected using < property > tag:
 
-'<bean id="userBean" class="com.sunilos.spring.bean.User">
- <property name="role" ref="roleBean" />
-</bean>'
+`<bean id="userBean" class="com.sunilos.spring.bean.User">`
+ `<property name="role" ref="roleBean" />`
+`</bean>`
 
 It contains _component-scan_ tag to auto discover beans annotated by @Component, @Service, @Repository, @Configure etc. 
 

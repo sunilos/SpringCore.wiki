@@ -10,16 +10,19 @@ Bean dependencies are injected using < property > tag:
  `<property name="role" ref="roleBean" />`
 `</bean>`
 
-It contains _component-scan_ tag to auto discover beans annotated by @Component, @Service, @Repository, @Configure etc. 
+It contains _component-scan_ tag to auto-discover beans annotated by @Component, @Service, @Repository, @Configure etc. 
 
 `<context:component-scan base-package="com.sunilos.spring" />`
 
-# ConfigContext.java
+# AppConfig.java
 This Java class contains bean configuration.  This file is made configurable using @Configure annotation.
 Beans are configured in this class using @Bean annotation. 
  
-# TestApplicationContext
-This is main class of project that contains test code of all configured beans.
+# TestXMLConf.java
+This is main class of the project that contains test code for XML based configuration beans.
+
+# TestJavaConf.java
+This is main class of the project that contains test code for Java-based configuration beans
 
 
 

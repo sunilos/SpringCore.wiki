@@ -13,13 +13,13 @@ IOC Container manages life-cycle of beans and inject their dependencies.
 1. con.sunilos.spring.AppConfig.java
 
 # Test program
-1. com.sunilos.spring.test.TestBeanFactory
+1. com.sunilos.spring.test.TestBeanFactory: 
    Test BeanFactory container 
-1. com.sunilos.spring.test.TestXMLConf 
+1. com.sunilos.spring.test.TestXMLConf:  
    Test ApplicationContext container 
-1. com.sunilos.spring.test.TestJavaConf
+1. com.sunilos.spring.test.TestJavaConf: 
    Test Java based configuration 
-1. com.sunilos.spring.test.TestCollegeService
+1. com.sunilos.spring.test.TestCollegeService: 
    Test CollegeService CRUD operations using Hibernate and Spring DAO
 
  

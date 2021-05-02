@@ -1,4 +1,4 @@
-# About SOSSprongCore repository
+# About SprongCore repository
 
 This repository contains an example program for Spring Core.  Spring core defines beans and registers them with an IOC container.   
 IOC Container manages the life-cycle of beans and injects their dependencies.
